@@ -1,0 +1,123 @@
+{
+    "characters": {
+        "id": "integer",
+        "name": "string",
+        "height_cm": "integer",
+        "weight_kg": "integer",
+        "age": "integer",
+        "alignment": "string",
+        "race_id": "integer",
+        "size_id": "integer",
+        "background_id": "integer",
+        "notes": "string"
+    },
+    "skill_categories": {
+        "id": "integer",
+        "name": "string",
+        "domain": "string",
+        "description": "string",
+        "slug": "string"
+    },
+    "skills": {
+        "id": "integer",
+        "name": "string",
+        "category_id": "integer",
+        "description": "string",
+        "slug": "string",
+        "stat_id": "integer"
+    },
+    "stat_definitions": {
+        "id": "integer",
+        "name": "string",
+        "description": "string",
+        "slug": "string"
+    },
+    "resource_types": {
+        "id": "integer",
+        "name": "string",
+        "description": "string",
+        "slug": "string"
+    },
+    "races": {
+        "id": "integer",
+        "name": "string",
+        "description": "string",
+        "stat_points": "integer",
+        "skill_points": "integer",
+        "creature_type_id": "integer",
+        "size_id": "integer"
+    },
+    "sizes": {
+        "id": "integer",
+        "name": "string",
+        "description": "string",
+        "rank": "integer"
+    },
+    "backgrounds": {
+        "id": "integer",
+        "name": "string",
+        "description": "string"
+    },
+    "character_stats": {
+        "id": "integer",
+        "character_id": "integer",
+        "stat_definition_id": "integer",
+        "value": "integer"
+    },
+    "character_skills": {
+        "id": "integer",
+        "character_id": "integer",
+        "skill_id": "integer",
+        "ranks": "integer",
+        "chargen_mod": "integer"
+    },
+    "character_resources": {
+        "id": "integer",
+        "character_id": "integer",
+        "resource_type_id": "integer",
+        "value": "integer"
+    },
+    "resistance_types": {
+        "id": "integer",
+        "name": "string",
+        "description": "string"
+    },
+    "character_resistances": {
+        "id": "integer",
+        "character_id": "integer",
+        "resistance_type_id": "integer",
+        "value": "integer"
+    },
+    "traits": {
+        "id": "integer",
+        "name": "string",
+        "description": "string",
+        "cost": "integer"
+    },
+    "creature_types": {
+        "id": "integer",
+        "name": "string",
+        "description": "string"
+    },
+    "character_traits": {
+        "id": "integer",
+        "character_id": "integer",
+        "trait_id": "integer"
+    },
+    "trait_resource_grants": {
+        "id": "integer",
+        "trait_id": "integer",
+        "resource_type_id": "integer"
+    },
+    "trait_resistance_grants": {
+        "id": "integer",
+        "trait_id": "integer",
+        "resistance_type_id": "integer",
+        "value": "integer"
+    },
+    "race_trait_grants": {
+        "id": "integer",
+        "race_id": "integer",
+        "trait_id": "integer"
+    }
+}

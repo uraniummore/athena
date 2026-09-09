@@ -7,7 +7,7 @@ type ResourceStatBoxProps = {
 }
 
 type StatBoxWrapperProps = {
-   children: React.ReactNode, 
+   children?: React.ReactNode, 
    className?: string 
 }
 

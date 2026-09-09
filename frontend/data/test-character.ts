@@ -291,14 +291,14 @@ const testCharacter = {
           },
         },
         divine: {
-          name: "Divine",
+          name: "Thaumaturgy",
           base: 35,
           modifiers: {
             creation: 70,
           },
         },
         natural: {
-          name: "Natural",
+          name: "Spiritualism",
           base: 29,
           modifiers: {
             creation: 0,
